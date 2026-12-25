@@ -1,0 +1,2159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071326">
+<meta name="description" content="SMART ONE - Your premium all-in-one digital world.">
+<title>SMART ONE | Developed by Harsh</title>
+
+<style>
+:root {
+    --bg:#071326;
+    --bg2:#0b1c34;
+    --panel:#102440;
+    --panel2:#142c4b;
+    --blue:#56aaff;
+    --cyan:#5ce3ed;
+    --gold:#ffd18a;
+    --white:#f5f8ff;
+    --muted:#a4b5cc;
+    --border:rgba(155,190,235,.15);
+    --shadow:0 20px 55px rgba(0,0,0,.25);
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+body {
+    min-height:100vh;
+    font-family:Inter,"Segoe UI",Arial,sans-serif;
+    color:var(--white);
+    background:
+        radial-gradient(ellipse at 10% 0%,rgba(35,106,190,.22),transparent 35%),
+        radial-gradient(ellipse at 90% 20%,rgba(72,70,180,.15),transparent 32%),
+        var(--bg);
+    overflow-x:hidden;
+}
+
+button,input,textarea,select {
+    font:inherit;
+}
+
+button {
+    cursor:pointer;
+}
+
+a {
+    color:inherit;
+    text-decoration:none;
+}
+
+/* DEVELOPER TOP BAR */
+
+.developer-bar {
+    width:100%;
+    text-align:center;
+    padding:11px 15px;
+    background:linear-gradient(
+        90deg,
+        #10264d,
+        #194779,
+        #10264d
+    );
+    border-bottom:1px solid rgba(106,195,255,.28);
+    color:#d7edff;
+    font-size:12px;
+    font-weight:900;
+    letter-spacing:3px;
+    text-shadow:0 0 14px rgba(84,183,255,.7);
+}
+
+.developer-bar span {
+    color:#70ddff;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    position:sticky;
+    top:0;
+    z-index:50;
+    width:100%;
+    background:rgba(7,19,38,.86);
+    backdrop-filter:blur(20px);
+    border-bottom:1px solid var(--border);
+}
+
+.nav-inner {
+    max-width:1200px;
+    margin:auto;
+    padding:13px 22px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:18px;
+}
+
+.brand {
+    display:flex;
+    align-items:center;
+    gap:11px;
+    font-size:21px;
+    font-weight:900;
+    letter-spacing:.3px;
+}
+
+.brand-icon {
+    width:43px;
+    height:43px;
+    border-radius:15px;
+    display:grid;
+    place-items:center;
+    font-size:24px;
+    font-weight:900;
+    color:white;
+    background:linear-gradient(145deg,#36a4ff,#214c9b 65%,#12295c);
+    box-shadow:0 8px 25px rgba(50,147,255,.3);
+    border:1px solid rgba(150,216,255,.45);
+}
+
+.brand-name span {
+    color:var(--cyan);
+}
+
+.nav-links {
+    display:flex;
+    align-items:center;
+    gap:25px;
+    color:#bdcbe0;
+    font-size:14px;
+}
+
+.nav-links a {
+    transition:.2s;
+}
+
+.nav-links a:hover {
+    color:var(--cyan);
+}
+
+.nav-button {
+    padding:10px 15px;
+    border-radius:12px;
+    border:1px solid rgba(92,180,255,.32);
+    background:rgba(58,141,225,.13);
+    color:#d8edff;
+    font-weight:700;
+    font-size:13px;
+}
+
+/* HERO */
+
+.hero {
+    max-width:1200px;
+    margin:auto;
+    padding:76px 22px 48px;
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    align-items:center;
+    gap:35px;
+}
+
+.hero-badge {
+    display:inline-flex;
+    align-items:center;
+    gap:9px;
+    background:rgba(48,139,221,.12);
+    border:1px solid rgba(92,173,255,.28);
+    color:#b9e0ff;
+    border-radius:50px;
+    padding:9px 14px;
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.live-dot {
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#5ce6ae;
+    box-shadow:0 0 12px #5ce6ae;
+}
+
+.hero h1 {
+    margin:22px 0 17px;
+    font-size:clamp(40px,5.7vw,70px);
+    line-height:1.04;
+    letter-spacing:-2px;
+}
+
+.gradient-text {
+    background:linear-gradient(
+        90deg,
+        #60b7ff,
+        #65e3e9,
+        #ffcf86
+    );
+    background-clip:text;
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero-description {
+    max-width:590px;
+    color:var(--muted);
+    line-height:1.8;
+    font-size:15px;
+}
+
+.hero-buttons {
+    display:flex;
+    flex-wrap:wrap;
+    gap:13px;
+    margin-top:27px;
+}
+
+.primary-btn,
+.outline-btn {
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    gap:9px;
+    padding:14px 19px;
+    border-radius:13px;
+    font-size:13px;
+    font-weight:800;
+    transition:.25s;
+}
+
+.primary-btn {
+    color:white;
+    background:linear-gradient(100deg,#287ce0,#36a7e7);
+    box-shadow:0 12px 30px rgba(38,132,225,.24);
+    border:0;
+}
+
+.primary-btn:hover {
+    transform:translateY(-3px);
+    filter:brightness(1.1);
+}
+
+.outline-btn {
+    color:#e4f1ff;
+    background:rgba(255,255,255,.045);
+    border:1px solid var(--border);
+}
+
+.outline-btn:hover {
+    background:rgba(80,161,242,.12);
+}
+
+/* HERO ART */
+
+.hero-visual {
+    min-height:315px;
+    border-radius:29px;
+    border:1px solid rgba(110,184,250,.2);
+    background:
+        radial-gradient(circle at center,rgba(59,145,231,.25),transparent 55%),
+        linear-gradient(145deg,#142e50,#0b1b34);
+    display:grid;
+    place-items:center;
+    position:relative;
+    overflow:hidden;
+    box-shadow:var(--shadow);
+}
+
+.hero-visual:before,
+.hero-visual:after {
+    content:"";
+    position:absolute;
+    width:260px;
+    height:260px;
+    border:1px solid rgba(100,193,255,.12);
+    border-radius:50%;
+}
+
+.hero-visual:after {
+    width:330px;
+    height:330px;
+}
+
+.central-logo {
+    width:170px;
+    height:170px;
+    border-radius:47px;
+    display:grid;
+    place-items:center;
+    font-size:74px;
+    color:white;
+    background:linear-gradient(145deg,#64c7ff,#2672ce 55%,#17316e);
+    border:1px solid rgba(255,255,255,.42);
+    box-shadow:
+        0 0 70px rgba(66,165,255,.35),
+        inset 0 0 25px rgba(255,255,255,.2);
+    z-index:2;
+    animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%,100% {transform:translateY(0)}
+    50% {transform:translateY(-10px)}
+}
+
+.floating-card {
+    position:absolute;
+    z-index:3;
+    border:1px solid rgba(255,255,255,.13);
+    border-radius:13px;
+    padding:10px 13px;
+    background:rgba(7,21,40,.86);
+    backdrop-filter:blur(12px);
+    color:#e2f0ff;
+    font-size:12px;
+    box-shadow:var(--shadow);
+}
+
+.float-a {top:28px;left:25px}
+.float-b {top:75px;right:20px}
+.float-c {bottom:38px;left:28px}
+.float-d {bottom:26px;right:24px}
+
+/* QUICK STATS */
+
+.stats {
+    max-width:1156px;
+    margin:0 auto 40px;
+    padding:0 22px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+}
+
+.stat {
+    padding:17px;
+    border:1px solid var(--border);
+    background:rgba(17,39,65,.65);
+    border-radius:16px;
+    text-align:center;
+}
+
+.stat strong {
+    display:block;
+    color:#8edaff;
+    font-size:25px;
+    margin-bottom:4px;
+}
+
+.stat span {
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* SEARCH */
+
+.search-section {
+    max-width:780px;
+    margin:0 auto 27px;
+    padding:0 22px;
+}
+
+.search-box {
+    padding:9px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    border-radius:17px;
+    border:1px solid rgba(119,179,239,.23);
+    background:rgba(17,37,63,.92);
+    box-shadow:var(--shadow);
+}
+
+.search-icon {
+    font-size:20px;
+    padding-left:10px;
+    color:#94caff;
+}
+
+.search-box input {
+    flex:1;
+    width:100%;
+    min-width:0;
+    padding:12px 4px;
+    border:0;
+    outline:0;
+    color:white;
+    background:transparent;
+}
+
+.search-box input::placeholder {
+    color:#8295ae;
+}
+
+.search-box button {
+    padding:12px 19px;
+    color:white;
+    background:linear-gradient(100deg,#2879d9,#37a5e7);
+    border:0;
+    border-radius:11px;
+    font-weight:800;
+}
+
+/* MAIN CONTAINER */
+
+.main-container {
+    max-width:1200px;
+    margin:auto;
+    padding:0 22px 75px;
+}
+
+.welcome-panel {
+    padding:19px 21px;
+    border:1px solid var(--border);
+    border-radius:18px;
+    background:linear-gradient(
+        100deg,
+        rgba(32,79,130,.42),
+        rgba(17,35,61,.72)
+    );
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    margin-bottom:43px;
+}
+
+.welcome-panel strong {
+    font-size:16px;
+}
+
+.welcome-panel p {
+    margin-top:5px;
+    font-size:12px;
+    color:var(--muted);
+}
+
+.status-pill {
+    padding:8px 12px;
+    border-radius:50px;
+    color:#99f0cb;
+    background:rgba(79,207,152,.09);
+    border:1px solid rgba(79,207,152,.2);
+    font-size:10px;
+    font-weight:800;
+    white-space:nowrap;
+}
+
+/* CATEGORY */
+
+.category {
+    margin-bottom:43px;
+    scroll-margin-top:95px;
+}
+
+.category-heading {
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:15px;
+    margin-bottom:18px;
+}
+
+.category-label {
+    color:var(--cyan);
+    font-size:11px;
+    text-transform:uppercase;
+    font-weight:900;
+    letter-spacing:2px;
+    margin-bottom:8px;
+}
+
+.category-heading h2 {
+    font-size:25px;
+    letter-spacing:-.5px;
+}
+
+.category-heading p {
+    margin-top:6px;
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* CARDS */
+
+.tool-grid {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:15px;
+}
+
+.tool-card {
+    min-height:165px;
+    position:relative;
+    padding:19px;
+    border-radius:19px;
+    background:linear-gradient(145deg,#142c4a,#0d1e35);
+    border:1px solid var(--border);
+    cursor:pointer;
+    overflow:hidden;
+    transition:transform .24s,border-color .24s,box-shadow .24s;
+}
+
+.tool-card:after {
+    content:"";
+    position:absolute;
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:rgba(63,153,233,.08);
+    right:-65px;
+    bottom:-75px;
+    transition:.3s;
+}
+
+.tool-card:hover {
+    transform:translateY(-5px);
+    border-color:rgba(85,177,255,.55);
+    box-shadow:0 17px 36px rgba(0,0,0,.23);
+}
+
+.tool-card:hover:after {
+    transform:scale(1.5);
+}
+
+.card-top {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:17px;
+}
+
+.tool-icon {
+    width:45px;
+    height:45px;
+    display:grid;
+    place-items:center;
+    border-radius:14px;
+    background:linear-gradient(
+        145deg,
+        rgba(72,163,247,.22),
+        rgba(72,106,190,.15)
+    );
+    border:1px solid rgba(113,190,255,.18);
+    font-size:23px;
+}
+
+.card-arrow {
+    color:#7894b5;
+    font-size:20px;
+}
+
+.tool-card h3 {
+    font-size:15px;
+    margin-bottom:7px;
+}
+
+.tool-card p {
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.6;
+}
+
+/* SEARCH EMPTY MESSAGE */
+
+.empty-message {
+    display:none;
+    padding:22px;
+    border:1px dashed var(--border);
+    border-radius:14px;
+    text-align:center;
+    color:var(--muted);
+    margin-bottom:25px;
+}
+
+/* TOOL PANEL */
+
+.tool-panel {
+    display:none;
+    padding:25px;
+    margin-bottom:40px;
+    border-radius:21px;
+    background:linear-gradient(145deg,#142e4e,#0c1d34);
+    border:1px solid rgba(92,177,255,.3);
+    box-shadow:var(--shadow);
+    scroll-margin-top:95px;
+}
+
+.tool-panel-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    margin-bottom:23px;
+    padding-bottom:15px;
+    border-bottom:1px solid var(--border);
+}
+
+.tool-panel-header h2 {
+    color:#9bd2ff;
+    font-size:21px;
+}
+
+.close-tool {
+    padding:9px 13px;
+    border:1px solid var(--border);
+    background:rgba(255,255,255,.05);
+    color:white;
+    border-radius:10px;
+}
+
+.tool-content {
+    max-width:720px;
+}
+
+.tool-content p {
+    color:#c3d1e4;
+    line-height:1.7;
+    margin-bottom:12px;
+}
+
+.tool-content input,
+.tool-content textarea,
+.tool-content select {
+    width:100%;
+    background:#07172c;
+    border:1px solid #2c496d;
+    border-radius:11px;
+    padding:13px 14px;
+    color:white;
+    outline:none;
+    margin-bottom:12px;
+}
+
+.tool-content textarea {
+    resize:vertical;
+}
+
+.tool-content input:focus,
+.tool-content textarea:focus {
+    border-color:#62b6ff;
+    box-shadow:0 0 0 3px rgba(82,166,245,.1);
+}
+
+.tool-content button {
+    color:white;
+    background:linear-gradient(100deg,#2879d9,#39a1e5);
+    border:0;
+    border-radius:10px;
+    padding:11px 16px;
+    font-weight:800;
+    margin:3px 5px 10px 0;
+}
+
+.tool-content button:hover {
+    filter:brightness(1.13);
+}
+
+.tool-output {
+    min-height:48px;
+    padding:15px;
+    border:1px solid rgba(139,179,224,.15);
+    border-radius:12px;
+    background:#08172b;
+    color:#e4efff;
+    line-height:1.8;
+    overflow-wrap:anywhere;
+    margin:10px 0;
+}
+
+.help-text {
+    color:#8298b5!important;
+    font-size:11px;
+}
+
+/* CALENDAR */
+
+.calendar-box {
+    padding:20px;
+    border:1px solid var(--border);
+    border-radius:15px;
+    background:#091a30;
+    text-align:center;
+}
+
+.calendar-date {
+    font-size:32px;
+    font-weight:900;
+    color:#8bd5ff;
+    margin:10px 0;
+}
+
+/* ABOUT */
+
+.about-box {
+    padding:27px;
+    border-radius:21px;
+    border:1px solid var(--border);
+    background:linear-gradient(145deg,rgba(22,48,78,.88),rgba(12,27,47,.9));
+}
+
+.about-box h2 {
+    font-size:24px;
+    margin-bottom:14px;
+}
+
+.about-box p {
+    color:var(--muted);
+    line-height:1.9;
+    font-size:14px;
+    max-width:900px;
+}
+
+/* FOOTER */
+
+footer {
+    border-top:1px solid var(--border);
+    background:rgba(4,12,25,.55);
+    padding:30px 20px;
+    text-align:center;
+}
+
+.footer-brand {
+    font-size:20px;
+    font-weight:900;
+    margin-bottom:8px;
+}
+
+.footer-brand span {
+    color:var(--cyan);
+}
+
+footer p {
+    color:var(--muted);
+    font-size:12px;
+    line-height:1.8;
+}
+
+.footer-developer {
+    margin-top:12px;
+    color:#9ddcff;
+    font-size:11px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+    .hero {
+        grid-template-columns:1fr;
+    }
+
+    .hero-visual {
+        min-height:265px;
+    }
+
+    .tool-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+}
+
+@media(max-width:600px) {
+    .developer-bar {
+        font-size:10px;
+        letter-spacing:2px;
+    }
+
+    .nav-inner {
+        padding:11px 15px;
+    }
+
+    .brand {
+        font-size:17px;
+    }
+
+    .brand-icon {
+        width:38px;
+        height:38px;
+        border-radius:13px;
+    }
+
+    .nav-links {
+        gap:12px;
+        font-size:11px;
+    }
+
+    .nav-button {
+        display:none;
+    }
+
+    .hero {
+        padding:48px 17px 32px;
+        gap:25px;
+    }
+
+    .hero h1 {
+        letter-spacing:-1px;
+    }
+
+    .hero-description {
+        font-size:13px;
+    }
+
+    .hero-visual {
+        min-height:220px;
+    }
+
+    .central-logo {
+        width:130px;
+        height:130px;
+        border-radius:37px;
+        font-size:55px;
+    }
+
+    .floating-card {
+        font-size:10px;
+        padding:8px 10px;
+    }
+
+    .float-a {top:15px;left:12px}
+    .float-b {top:56px;right:10px}
+    .float-c {bottom:17px;left:13px}
+    .float-d {bottom:15px;right:12px}
+
+    .stats {
+        padding:0 17px;
+        gap:8px;
+    }
+
+    .stat {
+        padding:12px 7px;
+    }
+
+    .stat strong {
+        font-size:19px;
+    }
+
+    .stat span {
+        font-size:10px;
+    }
+
+    .search-section {
+        padding:0 16px;
+    }
+
+    .search-box {
+        gap:5px;
+    }
+
+    .search-box button {
+        padding:11px 13px;
+        font-size:12px;
+    }
+
+    .main-container {
+        padding:0 16px 50px;
+    }
+
+    .welcome-panel {
+        padding:15px;
+        align-items:flex-start;
+    }
+
+    .welcome-panel strong {
+        font-size:14px;
+    }
+
+    .welcome-panel p {
+        font-size:11px;
+    }
+
+    .status-pill {
+        font-size:9px;
+        padding:7px;
+    }
+
+    .category-heading h2 {
+        font-size:22px;
+    }
+
+    .tool-grid {
+        gap:10px;
+    }
+
+    .tool-card {
+        padding:14px;
+        min-height:151px;
+        border-radius:15px;
+    }
+
+    .tool-icon {
+        width:39px;
+        height:39px;
+        font-size:20px;
+    }
+
+    .tool-card h3 {
+        font-size:13px;
+    }
+
+    .tool-card p {
+        font-size:11px;
+    }
+
+    .tool-panel {
+        padding:16px;
+    }
+
+    .tool-panel-header h2 {
+        font-size:17px;
+    }
+
+    .about-box {
+        padding:20px;
+    }
+
+    .about-box h2 {
+        font-size:20px;
+    }
+}
+
+@media(max-width:370px) {
+    .nav-links {gap:8px}
+    .tool-grid {grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<!-- DEVELOPER CREDIT -->
+
+<div class="developer-bar">
+    ✦ <span>DEVELOPED BY HARSH</span> ✦
+</div>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+    <div class="nav-inner">
+
+        <a href="#home" class="brand">
+            <span class="brand-icon">S</span>
+            <span class="brand-name">SMART <span>ONE</span></span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <a href="#services" class="nav-button">Explore Tools ↗</a>
+
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-badge">
+            <span class="live-dot"></span>
+            YOUR ALL-IN-ONE DIGITAL HUB
+        </span>
+
+        <h1>
+            One Platform.<br>
+            <span class="gradient-text">Endless Possibilities.</span>
+        </h1>
+
+        <p class="hero-description">
+            Welcome to SMART ONE — your personal digital destination
+            for education, calculators, smart tools and everyday
+            online services. Everything useful, together in one place.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#services" class="primary-btn">
+                Explore Services ↗
+            </a>
+
+            <a href="#about" class="outline-btn">
+                Discover SMART ONE
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-visual">
+
+        <div class="central-logo">✦</div>
+
+        <div class="floating-card float-a">📚 Learn Smarter</div>
+        <div class="floating-card float-b">🧮 Calculate Faster</div>
+        <div class="floating-card float-c">🌐 Explore More</div>
+        <div class="floating-card float-d">⚡ Daily Tools</div>
+
+    </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+    <div class="stat">
+        <strong>14+</strong>
+        <span>Useful Tools & Services</span>
+    </div>
+
+    <div class="stat">
+        <strong>4</strong>
+        <span>Education Tools</span>
+    </div>
+
+    <div class="stat">
+        <strong>24/7</strong>
+        <span>Digital Access</span>
+    </div>
+
+</section>
+
+<!-- SEARCH -->
+
+<section class="search-section">
+
+    <div class="search-box">
+        <span class="search-icon">⌕</span>
+
+        <input
+            type="search"
+            id="toolSearch"
+            placeholder="Search tools, calculators, dictionary..."
+            oninput="filterTools()"
+            aria-label="Search tools"
+        >
+
+        <button onclick="filterTools()">Search</button>
+    </div>
+
+</section>
+
+<!-- MAIN CONTENT -->
+
+<main class="main-container" id="services">
+
+    <div class="welcome-panel">
+
+        <div>
+            <strong>Welcome to SMART ONE!</strong>
+            <p>Your digital world, thoughtfully organised in one place.</p>
+        </div>
+
+        <span class="status-pill">● READY TO EXPLORE</span>
+
+    </div>
+
+    <div class="empty-message" id="emptyMessage">
+        No matching tools found. Try another keyword.
+    </div>
+
+    <!-- TOOL OPEN AREA -->
+
+    <section class="tool-panel" id="toolPanel">
+
+        <div class="tool-panel-header">
+            <h2 id="toolTitle">SMART ONE Tool</h2>
+            <button class="close-tool" onclick="closeTool()">✕ Close</button>
+        </div>
+
+        <div class="tool-content" id="toolContent"></div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section class="category">
+
+        <div class="category-heading">
+            <div>
+                <div class="category-label">LEARN AND GROW</div>
+                <h2>📚 Education Tools</h2>
+                <p>Make your learning experience easier and smarter.</p>
+            </div>
+        </div>
+
+        <div class="tool-grid">
+
+            <div class="tool-card" data-search="dictionary english hindi meaning word" onclick="openTool('dictionary')">
+                <div class="card-top">
+                    <span class="tool-icon">📖</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>English Hindi Dictionary</h3>
+                <p>Discover Hindi meanings of English words.</p>
+            </div>
+
+            <div class="tool-card" data-search="translator language translate english hindi" onclick="openTool('translator')">
+                <div class="card-top">
+                    <span class="tool-icon">🌐</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Language Translator</h3>
+                <p>Translate English text into Hindi.</p>
+            </div>
+
+            <div class="tool-card" data-search="study notes writing save notebook" onclick="openTool('notes')">
+                <div class="card-top">
+                    <span class="tool-icon">📝</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Study Notes</h3>
+                <p>Write, save and manage your study notes.</p>
+            </div>
+
+            <div class="tool-card" data-search="quiz knowledge gk general knowledge" onclick="openTool('quiz')">
+                <div class="card-top">
+                    <span class="tool-icon">🎓</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Knowledge Quiz</h3>
+                <p>Challenge your general knowledge.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CALCULATORS -->
+
+    <section class="category">
+
+        <div class="category-heading">
+            <div>
+                <div class="category-label">SMART CALCULATIONS</div>
+                <h2>🧮 Calculators</h2>
+                <p>Calculate everyday values with simple tools.</p>
+            </div>
+        </div>
+
+        <div class="tool-grid">
+
+            <div class="tool-card" data-search="calculator maths basic calculation" onclick="openTool('calculator')">
+                <div class="card-top">
+                    <span class="tool-icon">🔢</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Calculator</h3>
+                <p>Perform basic mathematical calculations.</p>
+            </div>
+
+            <div class="tool-card" data-search="percentage marks percent calculator" onclick="openTool('percentage')">
+                <div class="card-top">
+                    <span class="tool-icon">📊</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Percentage Calculator</h3>
+                <p>Calculate percentages quickly and easily.</p>
+            </div>
+
+            <div class="tool-card" data-search="age birthday date birth calculator" onclick="openTool('age')">
+                <div class="card-top">
+                    <span class="tool-icon">🎂</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Age Calculator</h3>
+                <p>Calculate age using date of birth.</p>
+            </div>
+
+            <div class="tool-card" data-search="unit converter meter length km cm feet" onclick="openTool('converter')">
+                <div class="card-top">
+                    <span class="tool-icon">📏</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Unit Converter</h3>
+                <p>Convert meters into other length units.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DAILY TOOLS -->
+
+    <section class="category">
+
+        <div class="category-heading">
+            <div>
+                <div class="category-label">EVERYDAY UTILITIES</div>
+                <h2>⚡ Daily Useful Tools</h2>
+                <p>Simple digital utilities for everyday use.</p>
+            </div>
+        </div>
+
+        <div class="tool-grid">
+
+            <div class="tool-card" data-search="digital clock time current time" onclick="openTool('clock')">
+                <div class="card-top">
+                    <span class="tool-icon">🕒</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Digital Clock</h3>
+                <p>Check your current time and date.</p>
+            </div>
+
+            <div class="tool-card" data-search="calendar date today month year" onclick="openTool('calendar')">
+                <div class="card-top">
+                    <span class="tool-icon">📅</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Calendar</h3>
+                <p>View today's date and calendar.</p>
+            </div>
+
+            <div class="tool-card" data-search="stopwatch timer seconds time" onclick="openTool('stopwatch')">
+                <div class="card-top">
+                    <span class="tool-icon">⏱️</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Stopwatch</h3>
+                <p>Measure elapsed time with ease.</p>
+            </div>
+
+            <div class="tool-card" data-search="internet search web google information" onclick="openTool('search')">
+                <div class="card-top">
+                    <span class="tool-icon">🔎</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Internet Search</h3>
+                <p>Search information from the web.</p>
+            </div>
+
+            <div class="tool-card" data-search="weather climate temperature city" onclick="openTool('weather')">
+                <div class="card-top">
+                    <span class="tool-icon">🌤️</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Weather</h3>
+                <p>Explore weather information by city.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SERVICES -->
+
+    <section class="category">
+
+        <div class="category-heading">
+            <div>
+                <div class="category-label">EXPLORE THE INTERNET</div>
+                <h2>🛠️ Useful Services</h2>
+                <p>Quick access to useful online destinations.</p>
+            </div>
+        </div>
+
+        <div class="tool-grid">
+
+            <div class="tool-card" data-search="google search web" onclick="openTool('google')">
+                <div class="card-top">
+                    <span class="tool-icon">🌍</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Google</h3>
+                <p>Explore the web with Google Search.</p>
+            </div>
+
+            <div class="tool-card" data-search="wikipedia information knowledge encyclopedia" onclick="openTool('wikipedia')">
+                <div class="card-top">
+                    <span class="tool-icon">📚</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>Wikipedia</h3>
+                <p>Explore articles and knowledge online.</p>
+            </div>
+
+            <div class="tool-card" data-search="youtube video education learning" onclick="openTool('youtube')">
+                <div class="card-top">
+                    <span class="tool-icon">▶️</span>
+                    <span class="card-arrow">↗</span>
+                </div>
+                <h3>YouTube</h3>
+                <p>Discover videos and educational content.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="category about-box" id="about">
+
+        <div class="category-label">ABOUT OUR PLATFORM</div>
+
+        <h2>
+            SMART ONE —
+            <span class="gradient-text">Your Digital World.</span>
+        </h2>
+
+        <p>
+            SMART ONE is a personal multi-purpose digital portal.
+            It brings education tools, calculators, daily utilities
+            and useful online services together in one modern place.
+            Our goal is to make learning, exploring and everyday
+            digital tasks simpler and more convenient.
+        </p>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-brand">
+        SMART <span>ONE</span>
+    </div>
+
+    <p>Your Digital World. All in One Place.</p>
+    <p>© 2026 SMART ONE. All Rights Reserved.</p>
+
+    <div class="footer-developer">
+        ✦ DEVELOPED BY HARSH ✦
+    </div>
+
+</footer>
+
+<script>
+
+/* COMMON FUNCTIONS */
+
+const toolPanel = document.getElementById("toolPanel");
+const toolTitle = document.getElementById("toolTitle");
+const toolContent = document.getElementById("toolContent");
+
+let clockTimer = null;
+let stopwatchTimer = null;
+let stopwatchSeconds = 0;
+let quizIndex = 0;
+let quizScore = 0;
+let quizAnswered = false;
+
+function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+        "&":"&amp;",
+        "<":"&lt;",
+        ">":"&gt;",
+        '"':"&quot;",
+        "'":"&#039;"
+    })[char]);
+}
+
+function showTool(name, html) {
+    toolTitle.textContent = name;
+    toolContent.innerHTML = html;
+    toolPanel.style.display = "block";
+    toolPanel.scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function closeTool() {
+    clearInterval(clockTimer);
+    clockTimer = null;
+    pauseStopwatch();
+    toolPanel.style.display = "none";
+}
+
+/* OPEN TOOLS */
+
+function openTool(tool) {
+
+    closeTool();
+
+    if(tool === "dictionary") {
+
+        showTool("📖 English Hindi Dictionary", `
+            <p>Enter an English word to find its Hindi meaning.</p>
+            <input id="dictInput" placeholder="Example: Beautiful">
+            <button onclick="findMeaning()">Find Meaning</button>
+            <div class="tool-output" id="dictResult">
+                Hindi meaning will appear here.
+            </div>
+            <p class="help-text">Internet connection required.</p>
+        `);
+
+    }
+
+    else if(tool === "translator") {
+
+        showTool("🌐 Language Translator", `
+            <p>Enter English text to translate it into Hindi.</p>
+            <textarea id="translateInput" rows="5"
+                placeholder="Type your English text here..."></textarea>
+            <button onclick="translateToHindi()">Translate to Hindi</button>
+            <div class="tool-output" id="translateResult">
+                Your translation will appear here.
+            </div>
+            <p class="help-text">Translation service requires internet access.</p>
+        `);
+
+    }
+
+    else if(tool === "notes") {
+
+        showTool("📝 Study Notes", `
+            <p>Write your notes below. Save them in this browser.</p>
+            <textarea id="notesInput" rows="8"
+                placeholder="Start writing your notes..."></textarea>
+            <button onclick="saveNotes()">💾 Save Notes</button>
+            <button onclick="loadNotes()">📂 Load Notes</button>
+            <button onclick="clearNotes()">Clear Notes</button>
+            <div class="tool-output" id="notesStatus">
+                Your notes are stored locally in this browser.
+            </div>
+            <p class="help-text">Notes are not automatically synced to other devices.</p>
+        `);
+
+        document.getElementById("notesInput").value =
+            localStorage.getItem("smartOneNotes") || "";
+
+    }
+
+    else if(tool === "quiz") {
+
+        showTool("🎓 Knowledge Quiz", `
+            <div class="tool-output">
+                <h3 id="quizQuestion">Loading question...</h3>
+            </div>
+            <div id="quizOptions"></div>
+            <div class="tool-output" id="quizResult">
+                Choose your answer.
+            </div>
+            <button id="nextQuizBtn" onclick="nextQuestion()" style="display:none">
+                Next Question →
+            </button>
+            <button id="restartQuizBtn" onclick="startQuiz()">
+                Restart Quiz
+            </button>
+        `);
+
+        startQuiz();
+
+    }
+
+    else if(tool === "calculator") {
+
+        showTool("🔢 Calculator", `
+            <p>Enter a mathematical expression.</p>
+            <input id="calcInput" placeholder="Example: 125 + 25 * 2">
+            <button onclick="calculateResult()">Calculate</button>
+            <div class="tool-output" id="calcResult">
+                Your result will appear here.
+            </div>
+            <p class="help-text">Allowed: numbers, +, -, *, /, %, and brackets.</p>
+        `);
+
+    }
+
+    else if(tool === "percentage") {
+
+        showTool("📊 Percentage Calculator", `
+            <p>Enter obtained marks.</p>
+            <input id="obtainedMarks" type="number" min="0"
+                placeholder="Obtained marks">
+
+            <p>Enter total marks.</p>
+            <input id="totalMarks" type="number" min="1"
+                placeholder="Total marks">
+
+            <button onclick="calculatePercentage()">Calculate Percentage</button>
+            <div class="tool-output" id="percentageResult">
+                Percentage will appear here.
+            </div>
+        `);
+
+    }
+
+    else if(tool === "age") {
+
+        showTool("🎂 Age Calculator", `
+            <p>Select your date of birth.</p>
+            <input id="birthDate" type="date">
+            <button onclick="calculateAge()">Calculate Age</button>
+            <div class="tool-output" id="ageResult">
+                Your age will appear here.
+            </div>
+        `);
+
+        document.getElementById("birthDate").max =
+            new Date().toISOString().split("T")[0];
+
+    }
+
+    else if(tool === "converter") {
+
+        showTool("📏 Unit Converter", `
+            <p>Enter a length in meters.</p>
+            <input type="number" id="meterInput" min="0"
+                placeholder="Example: 100">
+            <button onclick="convertLength()">Convert Units</button>
+            <div class="tool-output" id="converterResult">
+                Conversion results will appear here.
+            </div>
+        `);
+
+    }
+
+    else if(tool === "clock") {
+
+        showTool("🕒 Digital Clock", `
+            <div class="calendar-box">
+                <div id="clockDate">Loading date...</div>
+                <div id="clockTime" class="calendar-date">00:00:00</div>
+                <div>SMART ONE Digital Clock</div>
+            </div>
+        `);
+
+        updateClock();
+
+    }
+
+    else if(tool === "calendar") {
+
+        let now = new Date();
+
+        showTool("📅 Calendar", `
+            <div class="calendar-box">
+                <div class="category-label">TODAY'S DATE</div>
+                <div class="calendar-date">
+                    ${now.getDate()}
+                </div>
+                <h2>
+                    ${now.toLocaleDateString("en-IN",{
+                        month:"long",
+                        year:"numeric"
+                    })}
+                </h2>
+                <p style="margin-top:12px">
+                    ${now.toLocaleDateString("en-IN",{
+                        weekday:"long"
+                    })}
+                </p>
+            </div>
+        `);
+
+    }
+
+    else if(tool === "stopwatch") {
+
+        showTool("⏱️ Stopwatch", `
+            <div class="calendar-box">
+                <div class="category-label">ELAPSED TIME</div>
+                <div class="calendar-date" id="stopwatchDisplay">
+                    00:00:00
+                </div>
+                <p>Measure your time with SMART ONE.</p>
+                <button onclick="startStopwatch()">Start</button>
+                <button onclick="pauseStopwatch()">Pause</button>
+                <button onclick="resetStopwatch()">Reset</button>
+            </div>
+        `);
+
+        stopwatchSeconds = 0;
+        updateStopwatch();
+
+    }
+
+    else if(tool === "search") {
+
+        showTool("🔎 Internet Search", `
+            <p>Enter anything you want to search online.</p>
+            <input id="internetQuery" placeholder="Search the internet...">
+            <button onclick="searchInternet()">Search Google</button>
+        `);
+
+    }
+
+    else if(tool === "weather") {
+
+        showTool("🌤️ Weather Search", `
+            <p>Enter your city name to find weather information.</p>
+            <input id="weatherCity" placeholder="Example: Patna">
+            <button onclick="searchWeather()">Check Weather</button>
+            <p class="help-text">
+                This opens a web search for the selected city.
+            </p>
+        `);
+
+    }
+
+    else if(tool === "google") {
+        window.open("https://www.google.com","_blank");
+    }
+
+    else if(tool === "wikipedia") {
+        window.open("https://www.wikipedia.org","_blank");
+    }
+
+    else if(tool === "youtube") {
+        window.open("https://www.youtube.com","_blank");
+    }
+
+}
+
+/* DICTIONARY */
+
+async function findMeaning() {
+
+    const word = document.getElementById("dictInput").value.trim();
+    const result = document.getElementById("dictResult");
+
+    if(!word) {
+        result.textContent = "Please enter an English word.";
+        return;
+    }
+
+    result.textContent = "Finding meaning...";
+
+    try {
+
+        const url =
+            "https://api.mymemory.translated.net/get?q=" +
+            encodeURIComponent(word) + "&langpair=en|hi";
+
+        const response = await fetch(url);
+
+        if(!response.ok) throw new Error("Request failed");
+
+        const data = await response.json();
+        const meaning = data.responseData?.translatedText;
+
+        if(!meaning || meaning.toLowerCase() === word.toLowerCase()) {
+            result.textContent = "Meaning not found. Try another word.";
+            return;
+        }
+
+        result.textContent = word + " = " + meaning;
+
+    } catch(error) {
+
+        result.textContent =
+            "Unable to connect. Check your internet connection and try again.";
+
+    }
+
+}
+
+/* TRANSLATOR */
+
+async function translateToHindi() {
+
+    const text = document.getElementById("translateInput").value.trim();
+    const result = document.getElementById("translateResult");
+
+    if(!text) {
+        result.textContent = "Please enter some English text.";
+        return;
+    }
+
+    result.textContent = "Translating...";
+
+    try {
+
+        const url =
+            "https://api.mymemory.translated.net/get?q=" +
+            encodeURIComponent(text) + "&langpair=en|hi";
+
+        const response = await fetch(url);
+
+        if(!response.ok) throw new Error("Translation failed");
+
+        const data = await response.json();
+
+        result.textContent =
+            data.responseData?.translatedText || "Translation not available.";
+
+    } catch(error) {
+
+        result.textContent = "Translation failed. Please try again.";
+
+    }
+
+}
+
+/* STUDY NOTES */
+
+function saveNotes() {
+
+    const notes = document.getElementById("notesInput").value;
+
+    try {
+        localStorage.setItem("smartOneNotes",notes);
+        document.getElementById("notesStatus").textContent =
+            "Your notes have been saved successfully!";
+    } catch(error) {
+        document.getElementById("notesStatus").textContent =
+            "Unable to save notes in this browser.";
+    }
+
+}
+
+function loadNotes() {
+
+    document.getElementById("notesInput").value =
+        localStorage.getItem("smartOneNotes") || "";
+
+    document.getElementById("notesStatus").textContent =
+        "Saved notes loaded.";
+
+}
+
+function clearNotes() {
+
+    document.getElementById("notesInput").value = "";
+    localStorage.removeItem("smartOneNotes");
+
+    document.getElementById("notesStatus").textContent =
+        "Notes cleared.";
+
+}
+
+/* CALCULATOR */
+
+function calculateResult() {
+
+    const expression = document.getElementById("calcInput").value.trim();
+    const result = document.getElementById("calcResult");
+
+    if(!expression) {
+        result.textContent = "Please enter a calculation.";
+        return;
+    }
+
+    if(!/^[0-9+\-*/().%\s]+$/.test(expression)) {
+        result.textContent = "Only mathematical numbers and operators are allowed.";
+        return;
+    }
+
+    try {
+
+        const answer = Function('"use strict"; return (' + expression + ')')();
+
+        if(!Number.isFinite(answer)) {
+            result.textContent = "Invalid calculation.";
+            return;
+        }
+
+        result.textContent = "Result: " + answer;
+
+    } catch(error) {
+
+        result.textContent = "Please enter a valid mathematical expression.";
+
+    }
+
+}
+
+/* PERCENTAGE */
+
+function calculatePercentage() {
+
+    const obtainedText = document.getElementById("obtainedMarks").value;
+    const totalText = document.getElementById("totalMarks").value;
+    const result = document.getElementById("percentageResult");
+
+    const obtained = Number(obtainedText);
+    const total = Number(totalText);
+
+    if(
+        obtainedText === "" ||
+        totalText === "" ||
+        total <= 0 ||
+        obtained < 0 ||
+        obtained > total
+    ) {
+        result.textContent = "Please enter valid marks.";
+        return;
+    }
+
+    result.textContent =
+        "Your Percentage: " +
+        ((obtained / total) * 100).toFixed(2) + "%";
+
+}
+
+/* AGE CALCULATOR */
+
+function calculateAge() {
+
+    const input = document.getElementById("birthDate").value;
+    const result = document.getElementById("ageResult");
+
+    if(!input) {
+        result.textContent = "Please select your date of birth.";
+        return;
+    }
+
+    const birth = new Date(input + "T00:00:00");
+    const today = new Date();
+
+    if(Number.isNaN(birth.getTime()) || birth > today) {
+        result.textContent = "Please select a valid date.";
+        return;
+    }
+
+    let years = today.getFullYear() - birth.getFullYear();
+    let months = today.getMonth() - birth.getMonth();
+    let days = today.getDate() - birth.getDate();
+
+    if(days < 0) {
+        months--;
+        const previousMonthDays =
+            new Date(today.getFullYear(),today.getMonth(),0).getDate();
+        days += previousMonthDays;
+    }
+
+    if(months < 0) {
+        years--;
+        months += 12;
+    }
+
+    result.textContent =
+        "Your Age: " + years + " Years, " +
+        months + " Months, " + days + " Days.";
+
+}
+
+/* UNIT CONVERTER */
+
+function convertLength() {
+
+    const value = document.getElementById("meterInput").value;
+    const result = document.getElementById("converterResult");
+
+    if(value === "" || !Number.isFinite(Number(value)) || Number(value) < 0) {
+        result.textContent = "Please enter a valid non-negative value.";
+        return;
+    }
+
+    const meters = Number(value);
+
+    result.innerHTML =
+        "Meters: " + meters +
+        "<br>Kilometers: " + meters / 1000 +
+        "<br>Centimeters: " + meters * 100 +
+        "<br>Millimeters: " + meters * 1000 +
+        "<br>Feet: " + (meters * 3.28084).toFixed(3) +
+        "<br>Inches: " + (meters * 39.3701).toFixed(3);
+
+}
+
+/* DIGITAL CLOCK */
+
+function updateClock() {
+
+    function tick() {
+
+        const time = document.getElementById("clockTime");
+        const date = document.getElementById("clockDate");
+
+        if(!time || !date) return;
+
+        const now = new Date();
+
+        time.textContent =
+            now.toLocaleTimeString("en-IN");
+
+        date.textContent =
+            now.toLocaleDateString("en-IN",{
+                weekday:"long",
+                day:"numeric",
+                month:"long",
+                year:"numeric"
+            });
+
+    }
+
+    tick();
+    clockTimer = setInterval(tick,1000);
+
+}
+
+/* STOPWATCH */
+
+function formatStopwatch() {
+
+    const hours = Math.floor(stopwatchSeconds / 3600);
+    const minutes = Math.floor((stopwatchSeconds % 3600) / 60);
+    const seconds = stopwatchSeconds % 60;
+
+    return [hours,minutes,seconds]
+        .map(value=>String(value).padStart(2,"0"))
+        .join(":");
+
+}
+
+function updateStopwatch() {
+
+    const display = document.getElementById("stopwatchDisplay");
+
+    if(display) {
+        display.textContent = formatStopwatch();
+    }
+
+}
+
+function startStopwatch() {
+
+    if(stopwatchTimer) return;
+
+    stopwatchTimer = setInterval(()=>{
+        stopwatchSeconds++;
+        updateStopwatch();
+    },1000);
+
+}
+
+function pauseStopwatch() {
+
+    clearInterval(stopwatchTimer);
+    stopwatchTimer = null;
+
+}
+
+function resetStopwatch() {
+
+    pauseStopwatch();
+    stopwatchSeconds = 0;
+    updateStopwatch();
+
+}
+
+/* INTERNET SEARCH */
+
+function searchInternet() {
+
+    const query = document.getElementById("internetQuery").value.trim();
+
+    if(!query) return;
+
+    window.open(
+        "https://www.google.com/search?q=" + encodeURIComponent(query),
+        "_blank",
+        "noopener"
+    );
+
+}
+
+/* WEATHER */
+
+function searchWeather() {
+
+    const city = document.getElementById("weatherCity").value.trim();
+
+    if(!city) return;
+
+    window.open(
+        "https://www.google.com/search?q=" +
+        encodeURIComponent("weather in " + city),
+        "_blank",
+        "noopener"
+    );
+
+}
+
+/* KNOWLEDGE QUIZ */
+
+const quizQuestions = [
+
+    {
+        question:"What is the capital of India?",
+        options:["Mumbai","New Delhi","Kolkata","Patna"],
+        answer:"New Delhi"
+    },
+
+    {
+        question:"Which planet is known as the Red Planet?",
+        options:["Venus","Mars","Jupiter","Saturn"],
+        answer:"Mars"
+    },
+
+    {
+        question:"How many days are there in a week?",
+        options:["5","6","7","8"],
+        answer:"7"
+    },
+
+    {
+        question:"Which is the largest ocean?",
+        options:["Indian Ocean","Atlantic Ocean","Pacific Ocean","Arctic Ocean"],
+        answer:"Pacific Ocean"
+    },
+
+    {
+        question:"What is the national animal of India?",
+        options:["Lion","Tiger","Elephant","Leopard"],
+        answer:"Tiger"
+    },
+
+    {
+        question:"Which gas do plants absorb?",
+        options:["Oxygen","Carbon Dioxide","Nitrogen","Hydrogen"],
+        answer:"Carbon Dioxide"
+    }
+
+];
+
+function startQuiz() {
+
+    quizIndex = 0;
+    quizScore = 0;
+    quizAnswered = false;
+
+    renderQuestion();
+
+}
+
+function renderQuestion() {
+
+    const question = quizQuestions[quizIndex];
+
+    document.getElementById("quizQuestion").textContent =
+        "Question " + (quizIndex + 1) + " of " +
+        quizQuestions.length + ": " + question.question;
+
+    const optionsBox = document.getElementById("quizOptions");
+
+    optionsBox.innerHTML = question.options.map((option,index)=>
+        `<button
+            style="display:block;width:100%;text-align:left;margin:7px 0"
+            onclick="checkQuizAnswer(${index})">
+            ${String.fromCharCode(65+index)}. ${escapeHTML(option)}
+        </button>`
+    ).join("");
+
+    document.getElementById("quizResult").textContent =
+        "Choose the correct answer.";
+
+    document.getElementById("nextQuizBtn").style.display = "none";
+    document.getElementById("restartQuizBtn").style.display = "inline-block";
+
+    quizAnswered = false;
+
+}
+
+function checkQuizAnswer(index) {
+
+    if(quizAnswered) return;
+
+    quizAnswered = true;
+
+    const question = quizQuestions[quizIndex];
+    const chosen = question.options[index];
+
+    const optionButtons = document.querySelectorAll("#quizOptions button");
+
+    optionButtons.forEach((button,i)=>{
+        button.disabled = true;
+
+        if(i === question.options.indexOf(question.answer)) {
+            button.style.background = "#168b69";
+        }
+
+        else if(i === index) {
+            button.style.background = "#a84652";
+        }
+
+    });
+
+    const result = document.getElementById("quizResult");
+
+    if(chosen === question.answer) {
+        quizScore++;
+        result.textContent = "Correct answer! Score: " + quizScore;
+    } else {
+        result.textContent =
+            "Not quite. Correct answer: " + question.answer;
+    }
+
+    const nextButton = document.getElementById("nextQuizBtn");
+    nextButton.style.display = "inline-block";
+
+    if(quizIndex === quizQuestions.length - 1) {
+        nextButton.textContent = "See Final Score";
+    } else {
+        nextButton.textContent = "Next Question →";
+    }
+
+}
+
+function nextQuestion() {
+
+    if(quizIndex < quizQuestions.length - 1) {
+        quizIndex++;
+        renderQuestion();
+    }
+
+    else {
+
+        document.getElementById("quizQuestion").textContent =
+            "🎉 Quiz Completed!";
+
+        document.getElementById("quizOptions").innerHTML = "";
+
+        document.getElementById("quizResult").textContent =
+            "Your Final Score: " + quizScore + " / " +
+            quizQuestions.length;
+
+        document.getElementById("nextQuizBtn").style.display = "none";
+    }
+
+}
+
+/* SEARCH ALL TOOLS */
+
+function filterTools() {
+
+    const query =
+        document.getElementById("toolSearch").value.toLowerCase().trim();
+
+    const cards = document.querySelectorAll(".tool-card");
+    let visible = 0;
+
+    cards.forEach(card=>{
+
+        const searchable =
+            (card.dataset.search + " " + card.innerText).toLowerCase();
+
+        const matched = searchable.includes(query);
+
+        card.style.display = matched ? "" : "none";
+
+        if(matched) visible++;
+
+    });
+
+    document.getElementById("emptyMessage").style.display =
+        visible === 0 ? "block" : "none";
+
+}
+
+</script>
+
+</body>
+</html>
